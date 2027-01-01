@@ -130,7 +130,6 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
       <legend>Mouvement</legend>
       <label class="field"><span class="field-row">Vitesse <output data-out="speed"></output></span><input type="range" min="40" max="600" step="10" data-set="speed"></label>
       <label class="field"><span class="field-row">Taille <output data-out="size" data-suffix="%"></output></span><input type="range" min="10" max="45" step="1" data-set="size"></label>
-      <label class="field"><span class="field-row">Logos <output data-out="count"></output></span><input type="range" min="1" max="10" step="1" data-set="count"></label>
     </fieldset>
     <fieldset data-royale-opts hidden>
       <legend>Royale</legend>
@@ -156,8 +155,8 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     { name: "Violet", hex: "#b45cff" }, { name: "Rose", hex: "#ff4fc3" }, { name: "Menthe", hex: "#00f5a0" },
     { name: "Corail", hex: "#ff6b6b" }
   ];
-  const DEFAULTS = { speed: 100, size: 25, royaleSize: 20, count: 1, royaleCount: 10, royale: false, showLb: true };
-  const KEY = "dvdscreen:ss:v7", TIME_KEY = "dvdscreen:totalSec:v1";
+  const DEFAULTS = { speed: 100, size: 25, royaleSize: 20, royaleCount: 10, royale: false, showLb: true };
+  const KEY = "dvdscreen:ss:v8", TIME_KEY = "dvdscreen:totalSec:v1";
 
   const stage = document.querySelector("[data-stage]"), canvas = stage.querySelector("canvas"), ctx = canvas.getContext("2d");
   const pop = stage.querySelector(".corner-pop"), winPop = stage.querySelector("[data-win-pop]");
@@ -257,12 +256,22 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
   const syncEntities = () => {
     if (state.royale) return initRoyale();
     eliminated = []; champion = null; matchSec = 0;
-    while (entities.length < state.count) {
-      const a = ((entities.length === 0 ? 45 : 35 + Math.random() * 20) * Math.PI) / 180;
-      entities.push({ id: entities.length, name: "", color: pickClassic(), alive: true, outOrder: 0, x: Math.random() * Math.max(1, viewW - logoW), y: Math.random() * Math.max(1, viewH - logoH), dx: Math.random() < .5 ? -1 : 1, dy: Math.random() < .5 ? -1 : 1, ax: Math.cos(a) * Math.SQRT2, ay: Math.sin(a) * Math.SQRT2, lastCorner: 0 });
-    }
-    entities.length = state.count;
-    entities.forEach((e) => { e.alive = true; if (!e.color) e.color = pickClassic(); });
+    const prev = entities[0];
+    const a = (45 * Math.PI) / 180;
+    entities = [{
+      id: 0,
+      name: "",
+      color: prev && prev.color ? prev.color : pickClassic(),
+      alive: true,
+      outOrder: 0,
+      x: prev ? Math.min(Math.max(0, prev.x), Math.max(0, viewW - logoW)) : Math.random() * Math.max(1, viewW - logoW),
+      y: prev ? Math.min(Math.max(0, prev.y), Math.max(0, viewH - logoH)) : Math.random() * Math.max(1, viewH - logoH),
+      dx: prev ? prev.dx : (Math.random() < .5 ? -1 : 1),
+      dy: prev ? prev.dy : (Math.random() < .5 ? -1 : 1),
+      ax: Math.cos(a) * Math.SQRT2,
+      ay: Math.sin(a) * Math.SQRT2,
+      lastCorner: 0
+    }];
     renderLeaderboard(); draw();
   };
 
@@ -339,7 +348,6 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     const k = el.dataset.set; state[k] = el.type === "checkbox" ? el.checked : Number(el.value); save();
     if (k === "royale" || k === "royaleCount") { hits = 0; hitsEl.textContent = "000"; layout(); syncEntities(); }
     else if (k === "size" || k === "royaleSize") layout();
-    else if (k === "count") syncEntities();
     syncUI();
   });
   stage.addEventListener("click", (e) => {
