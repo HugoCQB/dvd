@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DVD Screensaver</title>
+<style>
+@font-face{font-family:VT323;font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2")}
+:root{--edge:#e9dfc6;--osd:#7cffb2;--shadow:#b8456f}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000;color:#f3ead3;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+[hidden]{display:none !important}
+
+.stage{position:fixed;inset:0;background:#000;overflow:hidden;touch-action:manipulation;border:2px solid var(--edge);box-shadow:inset 0 0 0 3px #120f0c}
+.stage.is-idle{cursor:none}
+.stage canvas{display:block;width:100%;height:100%}
+.stage::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:10;background:repeating-linear-gradient(0deg,rgba(0,0,0,.07) 0 1px,transparent 1px 3px)}
+.stage::before{content:"";position:absolute;left:0;right:0;top:-20%;height:18%;z-index:2;pointer-events:none;background:linear-gradient(180deg,transparent,rgba(255,255,255,.14),transparent)}
+.stage.is-corner::before{animation:tracking .9s linear}
+@keyframes tracking{from{top:-20%}to{top:110%}}
+
+.osd{position:fixed;z-index:15;font:400 clamp(18px,2.2vw,26px)/1 VT323,monospace;letter-spacing:2px;text-transform:uppercase;color:var(--osd);text-shadow:0 0 6px rgba(124,255,178,.55),2px 2px 0 #000;pointer-events:none;display:flex;gap:18px;flex-wrap:wrap}
+.osd-tl{top:14px;left:18px}
+.osd-bl{bottom:14px;left:18px}
+.osd-br{bottom:14px;right:18px}
+.paused-txt{display:none}
+.is-paused .play-txt{display:none}
+.is-paused .paused-txt{display:inline}
+
+.corner-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:12;max-width:94vw;white-space:nowrap;font:400 clamp(2.1rem,8.5vw,5.75rem)/1 VT323,monospace;letter-spacing:clamp(1px,.45vw,5px);color:#ffe14d;text-shadow:3px 0 0 #ff3df2,-3px 0 0 #00e5ff;opacity:0;pointer-events:none}
+.corner-pop.show{animation:osdblink 1.4s steps(1,end)}
+.win-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:16;max-width:92vw;padding:18px 28px;border:3px solid #ffe14d;background:rgba(16,14,12,.92);box-shadow:0 0 24px rgba(255,225,77,.35),6px 6px 0 var(--shadow);font:400 clamp(2.2rem,7vw,4.8rem)/1 VT323,monospace;letter-spacing:3px;text-transform:uppercase;color:#ffe14d;text-shadow:3px 0 0 #ff3df2,-3px 0 0 #00e5ff;text-align:center;pointer-events:none}
+@keyframes osdblink{0%{opacity:1}15%{opacity:0}25%{opacity:1}90%{opacity:1}100%{opacity:0}}
+@media (max-width:420px){.corner-pop{white-space:normal;text-align:center;line-height:.95}}
+
+.bar{position:fixed;top:12px;right:14px;z-index:25;display:flex;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border:2px solid var(--edge);background:rgba(24,21,18,.9);box-shadow:3px 3px 0 var(--shadow);font:400 20px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase}
+.btn:hover{background:#3a2a2e}
+.btn[aria-pressed="true"]{background:#f3ead3;color:#1d1a16;box-shadow:none;translate:2px 2px}
+
+.leaderboard{position:fixed;top:62px;right:14px;z-index:18;width:min(220px,calc(100vw - 28px));padding:10px 12px;border:2px solid var(--edge);background:rgba(16,14,12,.84);box-shadow:4px 4px 0 rgba(0,0,0,.6);font:400 19px/1.15 VT323,monospace;letter-spacing:1px;text-transform:uppercase;pointer-events:none}
+.lb-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;padding-bottom:4px;border-bottom:2px dotted rgba(233,223,198,.35);color:var(--osd)}
+.lb-list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.lb-item{display:flex;align-items:center;gap:8px;padding:2px 4px}
+.lb-item.is-out{opacity:.42;text-decoration:line-through}
+.lb-item.is-champ{background:rgba(255,225,77,.14);outline:1px solid #ffe14d}
+.lb-swatch{width:12px;height:12px;border:1px solid #fff;flex:none}
+.lb-rank{width:22px;color:#b8ad94}
+.lb-status{margin-left:auto;font-size:15px}
+.lb-banner{margin-top:8px;padding:5px 6px;text-align:center;color:#ffe14d;border:1px solid #ffe14d;background:rgba(0,0,0,.65)}
+
+.settings{position:fixed;top:60px;right:14px;z-index:30;width:min(340px,calc(100vw - 28px));max-height:calc(100vh - 84px);overflow:auto;padding:14px 16px;border:3px solid var(--edge);background:rgba(24,21,18,.96);box-shadow:6px 6px 0 rgba(0,0,0,.6)}
+.settings-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.settings-title{margin:0;font:400 26px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase;color:var(--osd)}
+fieldset{margin:0 0 10px;padding:0;border:0}
+legend{margin-bottom:6px;font:400 18px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase;color:#b8ad94}
+.field{display:grid;gap:4px;margin-bottom:9px;font-size:13px}
+.field-row{display:flex;justify-content:space-between}
+input[type="range"]{width:100%;accent-color:var(--shadow)}
+.settings-foot{display:flex;justify-content:space-between;gap:8px;margin-top:8px}
+
+.arcade-check{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;padding:6px 2px}
+.arcade-check-label{font:400 22px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase;color:var(--edge)}
+.arcade-check input{position:absolute;opacity:0;pointer-events:none}
+.arcade-box{position:relative;display:inline-flex;align-items:center;justify-content:center;width:54px;height:30px;border:2px solid var(--edge);background:#120f0c;box-shadow:3px 3px 0 var(--shadow);font:400 18px/1 VT323,monospace;letter-spacing:1px;color:#b8ad94;transition:background .12s,color .12s}
+.arcade-box::after{content:"OFF"}
+.arcade-check input:checked + .arcade-box{background:var(--osd);color:#120f0c;border-color:var(--osd);box-shadow:none;translate:2px 2px}
+.arcade-check input:checked + .arcade-box::after{content:"ON"}
+.arcade-check input:focus-visible + .arcade-box{outline:2px solid #ffe14d;outline-offset:2px}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}}
+</style>
+</head>
+<body>
+<div class="stage" data-stage tabindex="0" role="application" aria-label="DVD Screensaver">
+  <canvas aria-hidden="true"></canvas>
+
+  <div class="osd osd-tl" aria-hidden="true">
+    <span class="play-txt">PLAY ▶</span>
+    <span class="paused-txt">PAUSE ❚❚</span>
+  </div>
+  <div class="osd osd-bl" aria-hidden="true">
+    <span>TOTAL <span data-stat="total">00:00</span></span>
+    <span data-match-hud hidden>MATCH <span data-stat="match">00:00</span></span>
+  </div>
+  <div class="osd osd-br" data-hits-hud aria-hidden="true">CORNERS <span data-stat="hits">000</span></div>
+
+  <div class="corner-pop" aria-hidden="true">★ Corner hit ★</div>
+  <div class="win-pop" data-win-pop hidden aria-hidden="true"></div>
+
+  <aside class="leaderboard" data-lb hidden aria-hidden="true">
+    <div class="lb-head"><span>BATTLE ROYALE</span><span data-lb-alive>10/10</span></div>
+    <ul class="lb-list" data-lb-list></ul>
+    <div class="lb-banner" data-lb-banner hidden></div>
+  </aside>
+
+  <div class="bar">
+    <button class="btn" type="button" data-action="pause" aria-pressed="false" title="Pause (Espace)">Pause</button>
+    <button class="btn" type="button" data-action="setup" aria-expanded="false" aria-controls="settings" title="Setup (S)">Setup</button>
+  </div>
+
+  <aside class="settings" id="settings" hidden>
+    <div class="settings-head">
+      <h2 class="settings-title">Setup</h2>
+      <button class="btn" type="button" data-action="setup" aria-label="Fermer">✕</button>
+    </div>
+    <fieldset>
+      <legend>Mode</legend>
+      <label class="arcade-check">
+        <span class="arcade-check-label">Battle Royale</span>
+        <input type="checkbox" data-set="royale">
+        <span class="arcade-box" aria-hidden="true"></span>
+      </label>
+    </fieldset>
+    <fieldset data-normal-opts>
+      <legend>Mouvement</legend>
+      <label class="field"><span class="field-row">Vitesse <output data-out="speed"></output></span><input type="range" min="40" max="600" step="10" data-set="speed"></label>
+      <label class="field"><span class="field-row">Logos <output data-out="count"></output></span><input type="range" min="1" max="10" data-set="count"></label>
+    </fieldset>
+    <fieldset data-royale-opts hidden>
+      <legend>Royale</legend>
+      <label class="field"><span class="field-row">Vitesse <output data-out="speed"></output></span><input type="range" min="40" max="600" step="10" data-set="speed"></label>
+      <label class="field"><span class="field-row">Logos <output data-out="royaleCount"></output></span><input type="range" min="2" max="10" step="1" data-set="royaleCount"></label>
+    </fieldset>
+    <div class="settings-foot">
+      <button class="btn" type="button" data-action="restart-royale" data-royale-only hidden>Relancer match</button>
+      <button class="btn" type="button" data-action="reset">Réinitialiser</button>
+    </div>
+  </aside>
+</div>
+
+<script>
+(() => {
+  "use strict";
+  const BG = "#000000", BASE_SIZE = 20, ROYALE_MAX_SIZE = 14, TOLERANCE = 6;
+  const PALETTE = ["#ff3b3b","#ff9f1c","#ffe14d","#3dff7a","#2ee6ff","#3d7bff","#b45cff","#ff4fc3"];
+  const ROYALE_COLORS = [
+    { name: "Rouge", hex: "#ff3b3b" }, { name: "Orange", hex: "#ff9f1c" }, { name: "Or", hex: "#ffe14d" },
+    { name: "Vert", hex: "#3dff7a" }, { name: "Cyan", hex: "#2ee6ff" }, { name: "Bleu", hex: "#3d7bff" },
+    { name: "Violet", hex: "#b45cff" }, { name: "Rose", hex: "#ff4fc3" }, { name: "Menthe", hex: "#00f5a0" },
+    { name: "Corail", hex: "#ff6b6b" }
+  ];
+  const DEFAULTS = { speed: 150, count: 1, royaleCount: 10, royale: false };
+  const KEY = "dvdscreen:ss:v4", TIME_KEY = "dvdscreen:totalSec:v1";
+
+  const stage = document.querySelector("[data-stage]"), canvas = stage.querySelector("canvas"), ctx = canvas.getContext("2d");
+  const pop = stage.querySelector(".corner-pop"), winPop = stage.querySelector("[data-win-pop]");
+  const matchHud = stage.querySelector("[data-match-hud]"), hitsHud = stage.querySelector("[data-hits-hud]");
+  const hitsEl = stage.querySelector('[data-stat="hits"]'), matchEl = stage.querySelector('[data-stat="match"]'), totalEl = stage.querySelector('[data-stat="total"]');
+  const settings = document.getElementById("settings"), pauseBtn = stage.querySelector('[data-action="pause"]');
+  const lbEl = stage.querySelector("[data-lb]"), lbList = stage.querySelector("[data-lb-list]"), lbAlive = stage.querySelector("[data-lb-alive]"), lbBanner = stage.querySelector("[data-lb-banner]");
+
+  let state = { ...DEFAULTS };
+  try { Object.assign(state, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch {}
+  let totalSec = 0;
+  try { totalSec = Math.max(0, Number(localStorage.getItem(TIME_KEY) || 0) || 0); } catch {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} };
+  const saveTime = () => { try { localStorage.setItem(TIME_KEY, String(totalSec)); } catch {} };
+
+  const mkCanvas = (w, h) => Object.assign(document.createElement("canvas"), { width: Math.max(1, w), height: Math.max(1, h) });
+  const dvdBase = (() => {
+    const c = mkCanvas(500, 300), g = c.getContext("2d");
+    g.fillStyle = "#fff";
+    g.fill(new Path2D("M469.9 212.1h-14.7l-.4 2.2h6.2l-2.2 17.3h2.6l2.3-17.3h5.7zM480.1 224.9l-3.1-12.8h-1.8l-6.7 19.5h2.2l5.4-15.1 3.1 15.1 8-15.1v15.1h2.6v-19.5h-2.6zM76.2 282.1 59 249.7H44.3l27.1 49.7h8.4l27.5-49.7H92.2zM141 275.4v24h13.3v-49.7H141zM285 299.4h36.8V291h-23v-13.3h21.7v-8.5h-21.7v-11h23v-8.5H285zM472 188.1c0-18.6-105.6-33.7-236-33.7S0 169.5 0 188.1s105.7 33.7 236 33.7 236-15 236-33.7zm-298.7.5c0-6.2 24.2-11.1 54.1-11.1s54 5 54 11-24.1 11.1-54 11.1-54-5-54-11zM392.3 249.5c-19.3 0-35 11.1-35 24.8s15.7 24.8 35 24.8 35-11 35-24.8c0-13.7-15.7-24.8-35-24.8zm0 40.6c-11.5 0-20.8-7-20.8-15.8 0-8.7 9.3-15.7 20.8-15.7s20.8 7 20.8 15.7-9.3 15.8-20.8 15.8zM214.8 249.7h-21v49.7h21s33.4 0 33.4-24.6-33.4-25-33.4-25zm-7 41.2v-32.7s26.2-1.7 26.2 16.5c0 18.1-26.1 16.2-26.1 16.2zM192 54.3a78 78 0 0 0-4-26.2h1.7L234.5 154 344.5 28h59.3S450 26.8 450 56.5s-38.4 41.2-63 41.2h-10.6l13.8-59.4h-48.3l-20.4 86.4h65.8c63 0 112.8-34.6 112.8-70.4C500 1.3 418.9.6 418.9.6h-102l-64.7 81.6L227 .6H43l-6.7 27.5h61.5c8.7.2 44 2.4 44 28.4 0 29.7-38.4 41.2-62.9 41.2H68.3L82 38.3H33.7l-20.4 86.4h65.8c63 0 112.8-34.6 112.8-70.4z"), "evenodd");
+    return c;
+  })();
+
+  const cache = new Map();
+  let scaled = null, viewW = 0, viewH = 0, dpr = 1, logoW = 0, logoH = 0;
+  let entities = [], eliminated = [], champion = null;
+  let paused = false, dirty = true, last = 0, matchSec = 0, hits = 0, popTimer = null, idleTimer = null, wakeLock = null, audio = null;
+
+  const fmt = (sec) => `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`;
+  const pickClassic = (skip) => { let c; do { c = PALETTE[Math.floor(Math.random() * PALETTE.length)]; } while (c === skip); return c; };
+  const shuffle = (arr) => {
+    const copy = arr.slice();
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  };
+
+  const getSprite = (color) => {
+    const w = Math.max(1, Math.round(logoW * dpr)), h = Math.max(1, Math.round(logoH * dpr));
+    if (!scaled || scaled.width !== w || scaled.height !== h) {
+      scaled = mkCanvas(w, h); const g = scaled.getContext("2d");
+      g.imageSmoothingQuality = "high"; g.drawImage(dvdBase, 0, 0, w, h); cache.clear();
+    }
+    if (cache.has(color)) return cache.get(color);
+    const out = mkCanvas(w, h), g = out.getContext("2d");
+    g.drawImage(scaled, 0, 0); g.globalCompositeOperation = "source-in"; g.fillStyle = color; g.fillRect(0, 0, w, h);
+    cache.set(color, out); return out;
+  };
+
+  const draw = () => {
+    if (!viewW || !viewH) return;
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = BG; ctx.fillRect(0, 0, canvas.width, canvas.height);
+    for (const e of entities) if (e.alive) ctx.drawImage(getSprite(e.color), Math.round(e.x * dpr), Math.round(e.y * dpr));
+    dirty = false;
+  };
+
+  const layout = () => {
+    if (!viewW || !viewH) return;
+    const r = dvdBase.height / dvdBase.width, pct = state.royale ? Math.min(BASE_SIZE, ROYALE_MAX_SIZE) : BASE_SIZE;
+    logoW = Math.max(24, (viewW * pct) / 100); logoH = logoW * r;
+    if (logoH > viewH * .6) { logoH = viewH * .6; logoW = logoH / r; }
+    scaled = null; cache.clear();
+    for (const e of entities) { e.x = Math.min(Math.max(0, e.x), Math.max(0, viewW - logoW)); e.y = Math.min(Math.max(0, e.y), Math.max(0, viewH - logoH)); }
+    draw();
+  };
+
+  const renderLeaderboard = () => {
+    lbEl.hidden = !state.royale;
+    winPop.hidden = !(state.royale && champion);
+    if (!state.royale) return;
+    const alive = entities.filter((e) => e.alive);
+    lbAlive.textContent = `${alive.length}/${entities.length}`;
+    const ordered = [...alive, ...[...eliminated].reverse()];
+    lbList.innerHTML = ordered.map((e, idx) => {
+      const isChamp = champion && e.id === champion.id;
+      const cls = ["lb-item", e.alive ? "" : "is-out", isChamp ? "is-champ" : ""].filter(Boolean).join(" ");
+      const status = isChamp ? "WIN" : (e.alive ? "LIVE" : `#${entities.length - e.outOrder + 1}`);
+      return `<li class="${cls}"><span class="lb-rank">${idx + 1}.</span><span class="lb-swatch" style="background:${e.color}"></span><span>${e.name}</span><span class="lb-status">${status}</span></li>`;
+    }).join("");
+    if (champion) {
+      lbBanner.hidden = false; lbBanner.textContent = `★ ${champion.name} a gagné ★`;
+      winPop.textContent = `★ ${champion.name} a gagné ★`;
+    } else lbBanner.hidden = true;
+  };
+
+  const initRoyale = () => {
+    eliminated = []; champion = null; matchSec = 0; matchEl.textContent = "00:00";
+    const n = Math.max(2, Math.min(10, Number(state.royaleCount) || 10));
+    const pool = shuffle(ROYALE_COLORS).slice(0, n);
+    entities = pool.map((c, i) => {
+      const a = ((32 + i * 2.5 + Math.random() * 12) * Math.PI) / 180;
+      return { id: i, name: c.name, color: c.hex, alive: true, outOrder: 0, x: Math.random() * Math.max(1, viewW - logoW), y: Math.random() * Math.max(1, viewH - logoH), dx: Math.random() < .5 ? -1 : 1, dy: Math.random() < .5 ? -1 : 1, ax: Math.cos(a) * Math.SQRT2, ay: Math.sin(a) * Math.SQRT2, lastCorner: 0 };
+    });
+    renderLeaderboard(); draw();
+  };
+
+  const syncEntities = () => {
+    if (state.royale) return initRoyale();
+    eliminated = []; champion = null; matchSec = 0;
+    while (entities.length < state.count) {
+      const a = ((entities.length === 0 ? 45 : 35 + Math.random() * 20) * Math.PI) / 180;
+      entities.push({ id: entities.length, name: "", color: pickClassic(), alive: true, outOrder: 0, x: Math.random() * Math.max(1, viewW - logoW), y: Math.random() * Math.max(1, viewH - logoH), dx: Math.random() < .5 ? -1 : 1, dy: Math.random() < .5 ? -1 : 1, ax: Math.cos(a) * Math.SQRT2, ay: Math.sin(a) * Math.SQRT2, lastCorner: 0 });
+    }
+    entities.length = state.count;
+    entities.forEach((e) => { e.alive = true; if (!e.color) e.color = pickClassic(); });
+    renderLeaderboard(); draw();
+  };
+
+  const resize = () => {
+    const rect = stage.getBoundingClientRect(); dpr = Math.min(window.devicePixelRatio || 1, 2);
+    viewW = rect.width; viewH = rect.height; canvas.width = Math.round(viewW * dpr); canvas.height = Math.round(viewH * dpr);
+    layout();
+  };
+
+  const beep8bit = () => {
+    audio ||= new (window.AudioContext || window.webkitAudioContext)();
+    if (audio.state === "suspended") audio.resume().catch(() => {});
+    const t0 = audio.currentTime, out = audio.createGain(); out.gain.value = .14; out.connect(audio.destination);
+    [523.25,659.25,783.99,1046.5,1318.51,1567.98].forEach((f, i) => {
+      const o = audio.createOscillator(), g = audio.createGain();
+      o.type = "square"; o.frequency.setValueAtTime(f, t0 + i * .06);
+      g.gain.setValueAtTime(.001, t0 + i * .06); g.gain.exponentialRampToValueAtTime(1, t0 + i * .06 + .01); g.gain.exponentialRampToValueAtTime(.001, t0 + i * .06 + .12);
+      o.connect(g).connect(out); o.start(t0 + i * .06); o.stop(t0 + i * .06 + .15);
+    });
+  };
+
+  const onCorner = (ent) => {
+    beep8bit();
+    if (state.royale && ent && ent.alive && !champion) {
+      ent.alive = false; eliminated.push(ent); ent.outOrder = eliminated.length;
+      const alive = entities.filter((e) => e.alive);
+      if (alive.length === 1) champion = alive[0];
+      else if (alive.length === 0) champion = ent;
+      pop.classList.remove("show"); stage.classList.remove("is-corner"); void pop.offsetWidth;
+      pop.textContent = `★ ${ent.name} éliminé ★`;
+      pop.classList.add("show"); stage.classList.add("is-corner");
+      clearTimeout(popTimer); popTimer = setTimeout(() => stage.classList.remove("is-corner"), 1000);
+      renderLeaderboard();
+      return;
+    }
+    hits++; hitsEl.textContent = String(hits).padStart(3, "0");
+    pop.classList.remove("show"); stage.classList.remove("is-corner"); void pop.offsetWidth;
+    pop.textContent = "★ Corner hit ★"; pop.classList.add("show"); stage.classList.add("is-corner");
+    clearTimeout(popTimer); popTimer = setTimeout(() => stage.classList.remove("is-corner"), 1000);
+  };
+
+  const syncUI = () => {
+    document.querySelectorAll("[data-set]").forEach((el) => {
+      const k = el.dataset.set;
+      if (el.type === "checkbox") el.checked = Boolean(state[k]);
+      else if (document.activeElement !== el) el.value = String(state[k]);
+    });
+    document.querySelectorAll("[data-out]").forEach((el) => { el.textContent = String(state[el.dataset.out]) + (el.dataset.suffix || ""); });
+    matchHud.hidden = !state.royale; hitsHud.hidden = state.royale;
+    document.querySelector("[data-normal-opts]").hidden = state.royale;
+    document.querySelector("[data-royale-opts]").hidden = !state.royale;
+    document.querySelectorAll("[data-royale-only]").forEach((el) => { el.hidden = !state.royale; });
+    stage.classList.toggle("is-paused", paused);
+    pauseBtn.setAttribute("aria-pressed", String(paused)); pauseBtn.textContent = paused ? "Lecture" : "Pause";
+    renderLeaderboard();
+  };
+
+  const toggleSetup = (force) => {
+    const open = typeof force === "boolean" ? force : settings.hidden;
+    settings.hidden = !open; stage.querySelector('[data-action="setup"]').setAttribute("aria-expanded", String(open));
+    if (open) stage.classList.remove("is-idle");
+  };
+
+  const reqLock = async () => { try { if ("wakeLock" in navigator && !wakeLock) { wakeLock = await navigator.wakeLock.request("screen"); wakeLock.addEventListener("release", () => { wakeLock = null; }); } } catch {} };
+  const enterFs = async () => { const req = stage.requestFullscreen || stage.webkitRequestFullscreen; if (req && !document.fullscreenElement && !document.webkitFullscreenElement) { try { await req.call(stage); } catch {} } reqLock(); };
+  const bumpIdle = () => { stage.classList.remove("is-idle"); clearTimeout(idleTimer); idleTimer = setTimeout(() => { if (settings.hidden) stage.classList.add("is-idle"); }, 2400); };
+
+  stage.addEventListener("pointermove", bumpIdle);
+  stage.addEventListener("pointerdown", (e) => { bumpIdle(); if (!settings.hidden && !settings.contains(e.target) && !e.target.closest('[data-action="setup"]')) toggleSetup(false); });
+  stage.addEventListener("input", (e) => {
+    const el = e.target.closest("[data-set]"); if (!el) return;
+    const k = el.dataset.set; state[k] = el.type === "checkbox" ? el.checked : Number(el.value); save();
+    if (k === "royale" || k === "royaleCount") { hits = 0; hitsEl.textContent = "000"; layout(); syncEntities(); }
+    else if (k === "count") syncEntities();
+    syncUI();
+  });
+  stage.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-action]"); if (!btn) return;
+    const act = btn.dataset.action;
+    if (act === "pause") paused = !paused;
+    else if (act === "setup") return toggleSetup();
+    else if (act === "restart-royale") { hits = 0; hitsEl.textContent = "000"; initRoyale(); }
+    else if (act === "reset") { state = { ...DEFAULTS }; hits = 0; hitsEl.textContent = "000"; totalSec = 0; totalEl.textContent = "00:00"; saveTime(); save(); layout(); syncEntities(); }
+    syncUI();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest("input")) return;
+    const k = e.key.toLowerCase();
+    if (k === " " || e.code === "Space") { e.preventDefault(); paused = !paused; syncUI(); }
+    else if (k === "s") toggleSetup(); else if (k === "f") enterFs(); else if (k === "escape" && !settings.hidden) toggleSetup(false);
+  });
+  document.addEventListener("fullscreenchange", () => { draw(); if (document.fullscreenElement) reqLock(); });
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { draw(); if (document.fullscreenElement) reqLock(); } });
+
+  totalEl.textContent = fmt(totalSec);
+  setInterval(() => {
+    if (paused) return;
+    totalSec++; totalEl.textContent = fmt(totalSec); saveTime();
+    if (state.royale && !champion) { matchSec++; matchEl.textContent = fmt(matchSec); }
+  }, 1000);
+
+  resize(); syncEntities(); syncUI(); bumpIdle();
+
+  const step = (ts) => {
+    const dt = Math.min(.05, (ts - last) / 1000 || 0); last = ts;
+    if (!paused && !(state.royale && champion)) {
+      const maxX = viewW - logoW, maxY = viewH - logoH;
+      for (const e of entities) {
+        if (!e.alive) continue;
+        e.x += e.dx * state.speed * e.ax * dt; e.y += e.dy * state.speed * e.ay * dt;
+        let hx = false, hy = false;
+        if (e.x <= 0) { e.x = 0; e.dx = 1; hx = true; } else if (e.x >= maxX) { e.x = maxX; e.dx = -1; hx = true; }
+        if (e.y <= 0) { e.y = 0; e.dy = 1; hy = true; } else if (e.y >= maxY) { e.y = maxY; e.dy = -1; hy = true; }
+        if (hx || hy) {
+          if (!state.royale) e.color = pickClassic(e.color);
+          if ((hx || e.x <= TOLERANCE || e.x >= maxX - TOLERANCE) && (hy || e.y <= TOLERANCE || e.y >= maxY - TOLERANCE) && ts - e.lastCorner > 500) {
+            e.lastCorner = ts; onCorner(e);
+          }
+        }
+      }
+      dirty = true;
+    }
+    if (dirty) draw();
+    requestAnimationFrame(step);
+  };
+
+  new ResizeObserver(resize).observe(stage);
+  requestAnimationFrame(step);
+})();
+</script>
+</body>
+</html>
+
