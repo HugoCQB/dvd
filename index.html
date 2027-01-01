@@ -21,55 +21,65 @@ button{cursor:pointer}
 .stage.is-corner::before{animation:tracking .9s linear}
 @keyframes tracking{from{top:-20%}to{top:110%}}
 
-.osd{position:fixed;z-index:15;font:400 clamp(18px,2.2vw,26px)/1 VT323,monospace;letter-spacing:2px;text-transform:uppercase;color:var(--osd);text-shadow:0 0 6px rgba(124,255,178,.55),2px 2px 0 #000;pointer-events:none;display:flex;gap:18px;flex-wrap:wrap}
-.osd-tl{top:14px;left:18px}
-.osd-bl{bottom:14px;left:18px}
-.osd-br{bottom:14px;right:18px}
+.osd{position:fixed;z-index:15;font:400 clamp(15px,2vw,24px)/1 VT323,monospace;letter-spacing:1.5px;text-transform:uppercase;color:var(--osd);text-shadow:0 0 6px rgba(124,255,178,.55),2px 2px 0 #000;pointer-events:none;display:flex;gap:14px;flex-wrap:wrap}
+.osd-tl{top:12px;left:14px}
+.osd-bl{bottom:12px;left:14px}
+.osd-br{bottom:12px;right:14px}
 .paused-txt{display:none}
 .is-paused .play-txt{display:none}
 .is-paused .paused-txt{display:inline}
 
-.corner-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:12;max-width:94vw;white-space:nowrap;font:400 clamp(2.1rem,8.5vw,5.75rem)/1 VT323,monospace;letter-spacing:clamp(1px,.45vw,5px);color:#ffe14d;text-shadow:3px 0 0 #ff3df2,-3px 0 0 #00e5ff;opacity:0;pointer-events:none}
+.corner-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:12;max-width:92vw;white-space:nowrap;font:400 clamp(1.8rem,7.5vw,5.2rem)/1 VT323,monospace;letter-spacing:clamp(1px,.4vw,4px);color:#ffe14d;text-shadow:3px 0 0 #ff3df2,-3px 0 0 #00e5ff;opacity:0;pointer-events:none}
 .corner-pop.show{animation:osdblink 1.4s steps(1,end)}
-.win-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:16;max-width:92vw;padding:18px 28px;border:3px solid #ffe14d;background:rgba(16,14,12,.92);box-shadow:0 0 24px rgba(255,225,77,.35),6px 6px 0 var(--shadow);font:400 clamp(2.2rem,7vw,4.8rem)/1 VT323,monospace;letter-spacing:3px;text-transform:uppercase;color:#ffe14d;text-shadow:3px 0 0 #ff3df2,-3px 0 0 #00e5ff;text-align:center;pointer-events:none}
+.win-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:16;max-width:90vw;padding:12px 20px;border:3px solid #ffe14d;background:rgba(16,14,12,.92);box-shadow:0 0 20px rgba(255,225,77,.35),4px 4px 0 var(--shadow);font:400 clamp(1.7rem,6vw,4.2rem)/1 VT323,monospace;letter-spacing:2px;text-transform:uppercase;color:#ffe14d;text-shadow:2px 0 0 #ff3df2,-2px 0 0 #00e5ff;text-align:center;pointer-events:none}
 @keyframes osdblink{0%{opacity:1}15%{opacity:0}25%{opacity:1}90%{opacity:1}100%{opacity:0}}
-@media (max-width:420px){.corner-pop{white-space:normal;text-align:center;line-height:.95}}
 
-.bar{position:fixed;top:12px;right:14px;z-index:25;display:flex;gap:8px}
-.btn{display:inline-flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border:2px solid var(--edge);background:rgba(24,21,18,.9);box-shadow:3px 3px 0 var(--shadow);font:400 20px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase}
+.bar{position:fixed;top:10px;right:12px;z-index:25;display:flex;gap:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 9px;border:2px solid var(--edge);background:rgba(24,21,18,.9);box-shadow:2px 2px 0 var(--shadow);font:400 17px/1 VT323,monospace;letter-spacing:.8px;text-transform:uppercase}
 .btn:hover{background:#3a2a2e}
 .btn[aria-pressed="true"]{background:#f3ead3;color:#1d1a16;box-shadow:none;translate:2px 2px}
 
-.leaderboard{position:fixed;top:62px;right:14px;z-index:18;width:min(220px,calc(100vw - 28px));padding:10px 12px;border:2px solid var(--edge);background:rgba(16,14,12,.84);box-shadow:4px 4px 0 rgba(0,0,0,.6);font:400 19px/1.15 VT323,monospace;letter-spacing:1px;text-transform:uppercase;pointer-events:none}
-.lb-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;padding-bottom:4px;border-bottom:2px dotted rgba(233,223,198,.35);color:var(--osd)}
-.lb-list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
-.lb-item{display:flex;align-items:center;gap:8px;padding:2px 4px}
+.leaderboard{position:fixed;top:48px;right:12px;z-index:18;width:158px;max-height:calc(100vh - 110px);overflow:auto;padding:6px 8px;border:2px solid var(--edge);background:rgba(16,14,12,.86);box-shadow:3px 3px 0 rgba(0,0,0,.6);font:400 15px/1.05 VT323,monospace;letter-spacing:.6px;text-transform:uppercase;pointer-events:none}
+.lb-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;padding-bottom:3px;border-bottom:1px dotted rgba(233,223,198,.35);color:var(--osd);font-size:14px}
+.lb-list{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.lb-item{display:flex;align-items:center;gap:5px;padding:1px 2px}
 .lb-item.is-out{opacity:.42;text-decoration:line-through}
-.lb-item.is-champ{background:rgba(255,225,77,.14);outline:1px solid #ffe14d}
-.lb-swatch{width:12px;height:12px;border:1px solid #fff;flex:none}
-.lb-rank{width:22px;color:#b8ad94}
-.lb-status{margin-left:auto;font-size:15px}
-.lb-banner{margin-top:8px;padding:5px 6px;text-align:center;color:#ffe14d;border:1px solid #ffe14d;background:rgba(0,0,0,.65)}
+.lb-item.is-champ{background:rgba(255,225,77,.16);outline:1px solid #ffe14d}
+.lb-swatch{width:9px;height:9px;border:1px solid #fff;flex:none}
+.lb-rank{width:16px;color:#b8ad94;font-size:13px}
+.lb-status{margin-left:auto;font-size:12px}
+.lb-banner{margin-top:5px;padding:3px 4px;text-align:center;color:#ffe14d;border:1px solid #ffe14d;background:rgba(0,0,0,.65);font-size:13px}
 
-.settings{position:fixed;top:60px;right:14px;z-index:30;width:min(340px,calc(100vw - 28px));max-height:calc(100vh - 84px);overflow:auto;padding:14px 16px;border:3px solid var(--edge);background:rgba(24,21,18,.96);box-shadow:6px 6px 0 rgba(0,0,0,.6)}
-.settings-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
-.settings-title{margin:0;font:400 26px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase;color:var(--osd)}
-fieldset{margin:0 0 10px;padding:0;border:0}
-legend{margin-bottom:6px;font:400 18px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase;color:#b8ad94}
-.field{display:grid;gap:4px;margin-bottom:9px;font-size:13px}
+.settings{position:fixed;top:48px;right:12px;z-index:30;width:min(310px,calc(100vw - 24px));max-height:calc(100vh - 76px);overflow:auto;padding:12px 14px;border:3px solid var(--edge);background:rgba(24,21,18,.96);box-shadow:5px 5px 0 rgba(0,0,0,.6)}
+.settings-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.settings-title{margin:0;font:400 22px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase;color:var(--osd)}
+fieldset{margin:0 0 8px;padding:0;border:0}
+legend{margin-bottom:5px;font:400 16px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase;color:#b8ad94}
+.field{display:grid;gap:3px;margin-bottom:8px;font-size:12px}
 .field-row{display:flex;justify-content:space-between}
 input[type="range"]{width:100%;accent-color:var(--shadow)}
-.settings-foot{display:flex;justify-content:space-between;gap:8px;margin-top:8px}
+.settings-foot{display:flex;justify-content:space-between;gap:6px;margin-top:6px}
 
-.arcade-check{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;padding:6px 2px}
-.arcade-check-label{font:400 22px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase;color:var(--edge)}
+.arcade-check{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;padding:4px 2px}
+.arcade-check-label{font:400 20px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase;color:var(--edge)}
 .arcade-check input{position:absolute;opacity:0;pointer-events:none}
-.arcade-box{position:relative;display:inline-flex;align-items:center;justify-content:center;width:54px;height:30px;border:2px solid var(--edge);background:#120f0c;box-shadow:3px 3px 0 var(--shadow);font:400 18px/1 VT323,monospace;letter-spacing:1px;color:#b8ad94;transition:background .12s,color .12s}
+.arcade-box{position:relative;display:inline-flex;align-items:center;justify-content:center;width:48px;height:26px;border:2px solid var(--edge);background:#120f0c;box-shadow:2px 2px 0 var(--shadow);font:400 16px/1 VT323,monospace;color:#b8ad94}
 .arcade-box::after{content:"OFF"}
 .arcade-check input:checked + .arcade-box{background:var(--osd);color:#120f0c;border-color:var(--osd);box-shadow:none;translate:2px 2px}
 .arcade-check input:checked + .arcade-box::after{content:"ON"}
-.arcade-check input:focus-visible + .arcade-box{outline:2px solid #ffe14d;outline-offset:2px}
 
+@media (max-width:600px){
+  .bar{top:8px;right:8px;gap:4px}
+  .btn{height:28px;padding:0 7px;font-size:15px;box-shadow:1px 1px 0 var(--shadow)}
+  .osd{font-size:15px;gap:10px;letter-spacing:1px}
+  .osd-tl{top:10px;left:10px}
+  .osd-bl,.osd-br{bottom:10px}
+  .osd-bl{left:10px}
+  .osd-br{right:10px}
+  .leaderboard{top:42px;right:8px;width:128px;padding:5px 6px;font-size:13px}
+  .corner-pop{white-space:normal;text-align:center;line-height:.95}
+  .settings{top:42px;right:8px;width:calc(100vw - 16px);padding:10px 12px}
+}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}}
 </style>
 </head>
@@ -83,21 +93,24 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
   </div>
   <div class="osd osd-bl" aria-hidden="true">
     <span>TOTAL <span data-stat="total">00:00</span></span>
+  </div>
+  <div class="osd osd-br" aria-hidden="true">
+    <span data-hits-hud>CORNERS <span data-stat="hits">000</span></span>
     <span data-match-hud hidden>MATCH <span data-stat="match">00:00</span></span>
   </div>
-  <div class="osd osd-br" data-hits-hud aria-hidden="true">CORNERS <span data-stat="hits">000</span></div>
 
   <div class="corner-pop" aria-hidden="true">★ Corner hit ★</div>
   <div class="win-pop" data-win-pop hidden aria-hidden="true"></div>
 
   <aside class="leaderboard" data-lb hidden aria-hidden="true">
-    <div class="lb-head"><span>BATTLE ROYALE</span><span data-lb-alive>10/10</span></div>
+    <div class="lb-head"><span>TOP</span><span data-lb-alive>10/10</span></div>
     <ul class="lb-list" data-lb-list></ul>
     <div class="lb-banner" data-lb-banner hidden></div>
   </aside>
 
   <div class="bar">
     <button class="btn" type="button" data-action="pause" aria-pressed="false" title="Pause (Espace)">Pause</button>
+    <button class="btn" type="button" data-action="lb" data-royale-only aria-pressed="true" title="Afficher/masquer classement" hidden>Top</button>
     <button class="btn" type="button" data-action="setup" aria-expanded="false" aria-controls="settings" title="Setup (S)">Setup</button>
   </div>
 
@@ -125,7 +138,7 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
       <label class="field"><span class="field-row">Logos <output data-out="royaleCount"></output></span><input type="range" min="2" max="10" step="1" data-set="royaleCount"></label>
     </fieldset>
     <div class="settings-foot">
-      <button class="btn" type="button" data-action="restart-royale" data-royale-only hidden>Relancer match</button>
+      <button class="btn" type="button" data-action="restart-royale" data-royale-only hidden>Relancer</button>
       <button class="btn" type="button" data-action="reset">Réinitialiser</button>
     </div>
   </aside>
@@ -142,14 +155,14 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     { name: "Violet", hex: "#b45cff" }, { name: "Rose", hex: "#ff4fc3" }, { name: "Menthe", hex: "#00f5a0" },
     { name: "Corail", hex: "#ff6b6b" }
   ];
-  const DEFAULTS = { speed: 150, count: 1, royaleCount: 10, royale: false };
-  const KEY = "dvdscreen:ss:v4", TIME_KEY = "dvdscreen:totalSec:v1";
+  const DEFAULTS = { speed: 100, count: 1, royaleCount: 10, royale: false, showLb: true };
+  const KEY = "dvdscreen:ss:v5", TIME_KEY = "dvdscreen:totalSec:v1";
 
   const stage = document.querySelector("[data-stage]"), canvas = stage.querySelector("canvas"), ctx = canvas.getContext("2d");
   const pop = stage.querySelector(".corner-pop"), winPop = stage.querySelector("[data-win-pop]");
   const matchHud = stage.querySelector("[data-match-hud]"), hitsHud = stage.querySelector("[data-hits-hud]");
   const hitsEl = stage.querySelector('[data-stat="hits"]'), matchEl = stage.querySelector('[data-stat="match"]'), totalEl = stage.querySelector('[data-stat="total"]');
-  const settings = document.getElementById("settings"), pauseBtn = stage.querySelector('[data-action="pause"]');
+  const settings = document.getElementById("settings"), pauseBtn = stage.querySelector('[data-action="pause"]'), lbBtn = stage.querySelector('[data-action="lb"]');
   const lbEl = stage.querySelector("[data-lb]"), lbList = stage.querySelector("[data-lb-list]"), lbAlive = stage.querySelector("[data-lb-alive]"), lbBanner = stage.querySelector("[data-lb-banner]");
 
   let state = { ...DEFAULTS };
@@ -176,10 +189,7 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
   const pickClassic = (skip) => { let c; do { c = PALETTE[Math.floor(Math.random() * PALETTE.length)]; } while (c === skip); return c; };
   const shuffle = (arr) => {
     const copy = arr.slice();
-    for (let i = copy.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [copy[i], copy[j]] = [copy[j], copy[i]];
-    }
+    for (let i = copy.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [copy[i], copy[j]] = [copy[j], copy[i]]; }
     return copy;
   };
 
@@ -213,7 +223,8 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
   };
 
   const renderLeaderboard = () => {
-    lbEl.hidden = !state.royale;
+    const show = state.royale && state.showLb && settings.hidden;
+    lbEl.hidden = !show;
     winPop.hidden = !(state.royale && champion);
     if (!state.royale) return;
     const alive = entities.filter((e) => e.alive);
@@ -303,6 +314,7 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     document.querySelector("[data-normal-opts]").hidden = state.royale;
     document.querySelector("[data-royale-opts]").hidden = !state.royale;
     document.querySelectorAll("[data-royale-only]").forEach((el) => { el.hidden = !state.royale; });
+    lbBtn.setAttribute("aria-pressed", String(Boolean(state.showLb)));
     stage.classList.toggle("is-paused", paused);
     pauseBtn.setAttribute("aria-pressed", String(paused)); pauseBtn.textContent = paused ? "Lecture" : "Pause";
     renderLeaderboard();
@@ -312,6 +324,7 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     const open = typeof force === "boolean" ? force : settings.hidden;
     settings.hidden = !open; stage.querySelector('[data-action="setup"]').setAttribute("aria-expanded", String(open));
     if (open) stage.classList.remove("is-idle");
+    renderLeaderboard();
   };
 
   const reqLock = async () => { try { if ("wakeLock" in navigator && !wakeLock) { wakeLock = await navigator.wakeLock.request("screen"); wakeLock.addEventListener("release", () => { wakeLock = null; }); } } catch {} };
@@ -331,6 +344,7 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     const btn = e.target.closest("[data-action]"); if (!btn) return;
     const act = btn.dataset.action;
     if (act === "pause") paused = !paused;
+    else if (act === "lb") { state.showLb = !state.showLb; save(); }
     else if (act === "setup") return toggleSetup();
     else if (act === "restart-royale") { hits = 0; hitsEl.textContent = "000"; initRoyale(); }
     else if (act === "reset") { state = { ...DEFAULTS }; hits = 0; hitsEl.textContent = "000"; totalSec = 0; totalEl.textContent = "00:00"; saveTime(); save(); layout(); syncEntities(); }
