@@ -29,9 +29,9 @@ button{cursor:pointer}
 .is-paused .play-txt{display:none}
 .is-paused .paused-txt{display:inline}
 
-.corner-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:12;max-width:92vw;white-space:nowrap;font:400 clamp(1.8rem,7.5vw,5.2rem)/1 VT323,monospace;letter-spacing:clamp(1px,.4vw,4px);color:#ffe14d;text-shadow:3px 0 0 #ff3df2,-3px 0 0 #00e5ff;opacity:0;pointer-events:none}
+.corner-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:12;max-width:96vw;white-space:nowrap;font:400 clamp(1.35rem,6.2vw,5rem)/1 VT323,monospace;letter-spacing:clamp(0px,.3vw,4px);color:#ffe14d;text-shadow:2px 0 0 #ff3df2,-2px 0 0 #00e5ff;opacity:0;pointer-events:none}
 .corner-pop.show{animation:osdblink 1.4s steps(1,end)}
-.win-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:16;max-width:90vw;padding:12px 20px;border:3px solid #ffe14d;background:rgba(16,14,12,.92);box-shadow:0 0 20px rgba(255,225,77,.35),4px 4px 0 var(--shadow);font:400 clamp(1.7rem,6vw,4.2rem)/1 VT323,monospace;letter-spacing:2px;text-transform:uppercase;color:#ffe14d;text-shadow:2px 0 0 #ff3df2,-2px 0 0 #00e5ff;text-align:center;pointer-events:none}
+.win-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:16;max-width:96vw;white-space:nowrap;padding:10px 18px;border:3px solid #ffe14d;background:rgba(16,14,12,.92);box-shadow:0 0 20px rgba(255,225,77,.35),4px 4px 0 var(--shadow);font:400 clamp(1.3rem,5.2vw,4rem)/1 VT323,monospace;letter-spacing:clamp(0px,.25vw,3px);text-transform:uppercase;color:#ffe14d;text-shadow:2px 0 0 #ff3df2,-2px 0 0 #00e5ff;text-align:center;pointer-events:none}
 @keyframes osdblink{0%{opacity:1}15%{opacity:0}25%{opacity:1}90%{opacity:1}100%{opacity:0}}
 
 .bar{position:fixed;top:10px;right:12px;z-index:25;display:flex;gap:6px}
@@ -77,7 +77,6 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
   .osd-bl{left:10px}
   .osd-br{right:10px}
   .leaderboard{top:42px;right:8px;width:clamp(124px,34vw,175px);padding:5px 6px}
-  .corner-pop{white-space:normal;text-align:center;line-height:.95}
   .settings{top:42px;right:8px;width:calc(100vw - 16px);padding:10px 12px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}}
@@ -130,11 +129,13 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     <fieldset data-normal-opts>
       <legend>Mouvement</legend>
       <label class="field"><span class="field-row">Vitesse <output data-out="speed"></output></span><input type="range" min="40" max="600" step="10" data-set="speed"></label>
-      <label class="field"><span class="field-row">Logos <output data-out="count"></output></span><input type="range" min="1" max="10" data-set="count"></label>
+      <label class="field"><span class="field-row">Taille <output data-out="size" data-suffix="%"></output></span><input type="range" min="10" max="45" step="1" data-set="size"></label>
+      <label class="field"><span class="field-row">Logos <output data-out="count"></output></span><input type="range" min="1" max="10" step="1" data-set="count"></label>
     </fieldset>
     <fieldset data-royale-opts hidden>
       <legend>Royale</legend>
       <label class="field"><span class="field-row">Vitesse <output data-out="speed"></output></span><input type="range" min="40" max="600" step="10" data-set="speed"></label>
+      <label class="field"><span class="field-row">Taille <output data-out="royaleSize" data-suffix="%"></output></span><input type="range" min="8" max="35" step="1" data-set="royaleSize"></label>
       <label class="field"><span class="field-row">Logos <output data-out="royaleCount"></output></span><input type="range" min="2" max="10" step="1" data-set="royaleCount"></label>
     </fieldset>
     <div class="settings-foot">
@@ -147,7 +148,7 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
 <script>
 (() => {
   "use strict";
-  const BG = "#000000", BASE_SIZE = 20, ROYALE_MAX_SIZE = 14, TOLERANCE = 6;
+  const BG = "#000000", TOLERANCE = 6;
   const PALETTE = ["#ff3b3b","#ff9f1c","#ffe14d","#3dff7a","#2ee6ff","#3d7bff","#b45cff","#ff4fc3"];
   const ROYALE_COLORS = [
     { name: "Rouge", hex: "#ff3b3b" }, { name: "Orange", hex: "#ff9f1c" }, { name: "Or", hex: "#ffe14d" },
@@ -155,8 +156,8 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     { name: "Violet", hex: "#b45cff" }, { name: "Rose", hex: "#ff4fc3" }, { name: "Menthe", hex: "#00f5a0" },
     { name: "Corail", hex: "#ff6b6b" }
   ];
-  const DEFAULTS = { speed: 100, count: 1, royaleCount: 10, royale: false, showLb: true };
-  const KEY = "dvdscreen:ss:v6", TIME_KEY = "dvdscreen:totalSec:v1";
+  const DEFAULTS = { speed: 100, size: 25, royaleSize: 20, count: 1, royaleCount: 10, royale: false, showLb: true };
+  const KEY = "dvdscreen:ss:v7", TIME_KEY = "dvdscreen:totalSec:v1";
 
   const stage = document.querySelector("[data-stage]"), canvas = stage.querySelector("canvas"), ctx = canvas.getContext("2d");
   const pop = stage.querySelector(".corner-pop"), winPop = stage.querySelector("[data-win-pop]");
@@ -214,7 +215,7 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
 
   const layout = () => {
     if (!viewW || !viewH) return;
-    const r = dvdBase.height / dvdBase.width, pct = state.royale ? Math.min(BASE_SIZE, ROYALE_MAX_SIZE) : BASE_SIZE;
+    const r = dvdBase.height / dvdBase.width, pct = state.royale ? Number(state.royaleSize) || 20 : Number(state.size) || 25;
     logoW = Math.max(24, (viewW * pct) / 100); logoH = logoW * r;
     if (logoH > viewH * .6) { logoH = viewH * .6; logoW = logoH / r; }
     scaled = null; cache.clear();
@@ -237,8 +238,8 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
       return `<li class="${cls}"><span class="lb-rank">${idx + 1}.</span><span class="lb-swatch" style="background:${e.color}"></span><span>${e.name}</span><span class="lb-status">${status}</span></li>`;
     }).join("");
     if (champion) {
-      lbBanner.hidden = false; lbBanner.textContent = `★ ${champion.name} a gagné ★`;
-      winPop.textContent = `★ ${champion.name} a gagné ★`;
+      lbBanner.hidden = false; lbBanner.textContent = `★ ${champion.name} gagne ★`;
+      winPop.textContent = `★ ${champion.name} gagne ★`;
     } else lbBanner.hidden = true;
   };
 
@@ -291,7 +292,7 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
       if (alive.length === 1) champion = alive[0];
       else if (alive.length === 0) champion = ent;
       pop.classList.remove("show"); stage.classList.remove("is-corner"); void pop.offsetWidth;
-      pop.textContent = `★ ${ent.name} éliminé ★`;
+      pop.textContent = `★ ${ent.name} OUT ★`;
       pop.classList.add("show"); stage.classList.add("is-corner");
       clearTimeout(popTimer); popTimer = setTimeout(() => stage.classList.remove("is-corner"), 1000);
       renderLeaderboard();
@@ -337,6 +338,7 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     const el = e.target.closest("[data-set]"); if (!el) return;
     const k = el.dataset.set; state[k] = el.type === "checkbox" ? el.checked : Number(el.value); save();
     if (k === "royale" || k === "royaleCount") { hits = 0; hitsEl.textContent = "000"; layout(); syncEntities(); }
+    else if (k === "size" || k === "royaleSize") layout();
     else if (k === "count") syncEntities();
     syncUI();
   });
@@ -347,7 +349,7 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     else if (act === "lb") { state.showLb = !state.showLb; save(); }
     else if (act === "setup") return toggleSetup();
     else if (act === "restart-royale") { hits = 0; hitsEl.textContent = "000"; initRoyale(); }
-    else if (act === "reset") { state = { ...DEFAULTS }; hits = 0; hitsEl.textContent = "000"; totalSec = 0; totalEl.textContent = "00:00"; saveTime(); save(); layout(); syncEntities(); }
+    else if (act === "reset") { hits = 0; hitsEl.textContent = "000"; totalSec = 0; totalEl.textContent = "00:00"; saveTime(); }
     syncUI();
   });
   document.addEventListener("keydown", (e) => {
