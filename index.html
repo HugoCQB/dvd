@@ -3,13 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>DVD Screensaver</title>
 <style>
 @font-face{font-family:VT323;font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2")}
 :root{--edge:#e9dfc6;--osd:#7cffb2;--shadow:#b8456f}
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000;color:#f3ead3;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-button,input{font:inherit;color:inherit}
+button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
 [hidden]{display:none !important}
 
@@ -31,7 +35,8 @@ button{cursor:pointer}
 
 .corner-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:12;max-width:96vw;white-space:nowrap;font:400 clamp(1.35rem,6.2vw,5rem)/1 VT323,monospace;letter-spacing:clamp(0px,.3vw,4px);color:#ffe14d;text-shadow:2px 0 0 #ff3df2,-2px 0 0 #00e5ff;opacity:0;pointer-events:none}
 .corner-pop.show{animation:osdblink 1.4s steps(1,end)}
-.win-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:16;max-width:96vw;white-space:nowrap;padding:10px 18px;border:3px solid #ffe14d;background:rgba(16,14,12,.92);box-shadow:0 0 20px rgba(255,225,77,.35),4px 4px 0 var(--shadow);font:400 clamp(1.3rem,5.2vw,4rem)/1 VT323,monospace;letter-spacing:clamp(0px,.25vw,3px);text-transform:uppercase;color:#ffe14d;text-shadow:2px 0 0 #ff3df2,-2px 0 0 #00e5ff;text-align:center;pointer-events:none}
+.win-pop{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:16;max-width:96vw;white-space:nowrap;padding:10px 18px;border:3px solid #ffe14d;background:rgba(16,14,12,.92);box-shadow:0 0 20px rgba(255,225,77,.35),4px 4px 0 var(--shadow);font:400 clamp(1.2rem,5vw,3.9rem)/1 VT323,monospace;letter-spacing:clamp(0px,.25vw,3px);text-transform:uppercase;color:#ffe14d;text-shadow:2px 0 0 #ff3df2,-2px 0 0 #00e5ff;text-align:center;pointer-events:none}
+.win-pop.is-lost{border-color:#ff3b3b;color:#ff6b6b;box-shadow:0 0 20px rgba(255,59,59,.35),4px 4px 0 #42141a}
 @keyframes osdblink{0%{opacity:1}15%{opacity:0}25%{opacity:1}90%{opacity:1}100%{opacity:0}}
 
 .bar{position:fixed;top:10px;right:12px;z-index:25;display:flex;gap:6px}
@@ -41,14 +46,17 @@ button{cursor:pointer}
 
 .leaderboard{position:fixed;top:calc(16px + clamp(28px,3.6vh,40px));right:12px;z-index:18;width:clamp(146px,18vw,290px);max-height:calc(100vh - 110px);overflow:auto;padding:clamp(6px,.9vw,12px) clamp(8px,1.1vw,14px);border:2px solid var(--edge);background:rgba(16,14,12,.86);box-shadow:3px 3px 0 rgba(0,0,0,.6);font:400 clamp(13px,1.35vw,23px)/1.12 VT323,monospace;letter-spacing:.6px;text-transform:uppercase;pointer-events:none}
 .lb-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;padding-bottom:4px;border-bottom:1px dotted rgba(233,223,198,.35);color:var(--osd);font-size:clamp(13px,1.3vw,22px)}
+.lb-bet{margin-bottom:5px;padding:3px 5px;border:1px solid rgba(233,223,198,.35);font-size:clamp(11px,1.05vw,18px);color:#ffe14d;display:flex;align-items:center;gap:5px}
 .lb-list{list-style:none;margin:0;padding:0;display:grid;gap:clamp(2px,.35vh,6px)}
 .lb-item{display:flex;align-items:center;gap:clamp(5px,.6vw,10px);padding:2px 4px}
 .lb-item.is-out{opacity:.42;text-decoration:line-through}
 .lb-item.is-champ{background:rgba(255,225,77,.16);outline:1px solid #ffe14d}
+.lb-item.is-bet{box-shadow:inset 2px 0 0 #ffe14d}
 .lb-swatch{width:clamp(9px,1vw,15px);height:clamp(9px,1vw,15px);border:1px solid #fff;flex:none}
 .lb-rank{width:clamp(16px,1.8vw,28px);color:#b8ad94;font-size:clamp(12px,1.15vw,19px)}
 .lb-status{margin-left:auto;font-size:clamp(11px,1.05vw,18px)}
 .lb-banner{margin-top:6px;padding:4px 6px;text-align:center;color:#ffe14d;border:1px solid #ffe14d;background:rgba(0,0,0,.65);font-size:clamp(12px,1.15vw,19px)}
+.lb-banner.is-lost{color:#ff6b6b;border-color:#ff3b3b}
 
 .settings{position:fixed;top:calc(16px + clamp(28px,3.6vh,40px));right:12px;z-index:30;width:min(310px,calc(100vw - 24px));max-height:calc(100vh - 76px);overflow:auto;padding:12px 14px;border:3px solid var(--edge);background:rgba(24,21,18,.96);box-shadow:5px 5px 0 rgba(0,0,0,.6)}
 .settings-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
@@ -57,8 +65,10 @@ fieldset{margin:0 0 8px;padding:0;border:0}
 legend{margin-bottom:5px;font:400 16px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase;color:#b8ad94}
 .field{display:grid;gap:3px;margin-bottom:8px;font-size:12px}
 .field-row{display:flex;justify-content:space-between}
+select{width:100%;height:32px;padding:0 8px;border:2px solid var(--edge);background:#120f0c;font:400 18px/1 VT323,monospace;letter-spacing:.8px;text-transform:uppercase}
 input[type="range"]{width:100%;accent-color:var(--shadow)}
-.settings-foot{display:flex;justify-content:space-between;gap:6px;margin-top:6px}
+.settings-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin-top:6px}
+.settings-note{margin:8px 0 0;font-size:11px;line-height:1.35;color:#b8ad94}
 
 .arcade-check{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;padding:4px 2px}
 .arcade-check-label{font:400 20px/1 VT323,monospace;letter-spacing:1px;text-transform:uppercase;color:var(--edge)}
@@ -103,6 +113,7 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
 
   <aside class="leaderboard" data-lb hidden aria-hidden="true">
     <div class="lb-head"><span>TOP</span><span data-lb-alive>10/10</span></div>
+    <div class="lb-bet" data-lb-bet hidden></div>
     <ul class="lb-list" data-lb-list></ul>
     <div class="lb-banner" data-lb-banner hidden></div>
   </aside>
@@ -115,7 +126,7 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
 
   <aside class="settings" id="settings" hidden>
     <div class="settings-head">
-      <h2 class="settings-title">Setup</h2>
+      <h2 class="settings-title">Setup · v11</h2>
       <button class="btn" type="button" data-action="setup" aria-label="Fermer">✕</button>
     </div>
     <fieldset>
@@ -133,14 +144,17 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     </fieldset>
     <fieldset data-royale-opts hidden>
       <legend>Royale</legend>
+      <label class="field"><span class="field-row">Pari couleur</span><select data-set="betColor" data-bet-select></select></label>
       <label class="field"><span class="field-row">Vitesse <output data-out="speed"></output></span><input type="range" min="40" max="600" step="10" data-set="speed"></label>
       <label class="field"><span class="field-row">Taille <output data-out="royaleSize" data-suffix="%"></output></span><input type="range" min="8" max="35" step="1" data-set="royaleSize"></label>
       <label class="field"><span class="field-row">Logos <output data-out="royaleCount"></output></span><input type="range" min="2" max="10" step="1" data-set="royaleCount"></label>
     </fieldset>
     <div class="settings-foot">
       <button class="btn" type="button" data-action="restart-royale" data-royale-only hidden>Relancer</button>
+      <button class="btn" type="button" data-action="install-pwa" hidden>Installer</button>
       <button class="btn" type="button" data-action="reset">Réinitialiser</button>
     </div>
+    <p class="settings-note" data-pwa-status>PWA plein écran (v11). Firefox : menu ⋮ → Installer si disponible.</p>
   </aside>
 </div>
 
@@ -155,18 +169,24 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     { name: "Violet", hex: "#b45cff" }, { name: "Rose", hex: "#ff4fc3" }, { name: "Menthe", hex: "#00f5a0" },
     { name: "Corail", hex: "#ff6b6b" }
   ];
-  const DEFAULTS = { speed: 100, size: 25, royaleSize: 20, royaleCount: 10, royale: false, showLb: true };
-  const KEY = "dvdscreen:ss:v8", TIME_KEY = "dvdscreen:totalSec:v1";
+  const DEFAULTS = { speed: 100, size: 25, royaleSize: 20, royaleCount: 10, royale: false, showLb: true, betColor: "" };
+  const APP_VERSION = "v11";
+  const KEY = `dvdscreen:ss:${APP_VERSION}`, TIME_KEY = "dvdscreen:totalSec:v1";
 
   const stage = document.querySelector("[data-stage]"), canvas = stage.querySelector("canvas"), ctx = canvas.getContext("2d");
   const pop = stage.querySelector(".corner-pop"), winPop = stage.querySelector("[data-win-pop]");
   const matchHud = stage.querySelector("[data-match-hud]"), hitsHud = stage.querySelector("[data-hits-hud]");
   const hitsEl = stage.querySelector('[data-stat="hits"]'), matchEl = stage.querySelector('[data-stat="match"]'), totalEl = stage.querySelector('[data-stat="total"]');
   const settings = document.getElementById("settings"), pauseBtn = stage.querySelector('[data-action="pause"]'), lbBtn = stage.querySelector('[data-action="lb"]');
-  const lbEl = stage.querySelector("[data-lb]"), lbList = stage.querySelector("[data-lb-list]"), lbAlive = stage.querySelector("[data-lb-alive]"), lbBanner = stage.querySelector("[data-lb-banner]");
+  const installBtn = stage.querySelector('[data-action="install-pwa"]'), pwaStatus = stage.querySelector("[data-pwa-status]");
+  const betSelect = stage.querySelector("[data-bet-select]");
+  const lbEl = stage.querySelector("[data-lb]"), lbBet = stage.querySelector("[data-lb-bet]"), lbList = stage.querySelector("[data-lb-list]"), lbAlive = stage.querySelector("[data-lb-alive]"), lbBanner = stage.querySelector("[data-lb-banner]");
 
-  let state = { ...DEFAULTS };
-  try { Object.assign(state, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch {}
+  let state = { ...DEFAULTS }, deferredPrompt = null;
+  try {
+    for (const k of ["dvdscreen:ss:v5","dvdscreen:ss:v6","dvdscreen:ss:v7","dvdscreen:ss:v8","dvdscreen:ss:v9","dvdscreen:ss:v10"]) localStorage.removeItem(k);
+    Object.assign(state, JSON.parse(localStorage.getItem(KEY) || "{}"));
+  } catch {}
   let totalSec = 0;
   try { totalSec = Math.max(0, Number(localStorage.getItem(TIME_KEY) || 0) || 0); } catch {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} };
@@ -180,9 +200,49 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     return c;
   })();
 
+  const setupPWA = () => {
+    try {
+      const icon = mkCanvas(192, 192), g = icon.getContext("2d");
+      g.fillStyle = "#000"; g.fillRect(0, 0, 192, 192);
+      g.strokeStyle = "#7cffb2"; g.lineWidth = 8; g.strokeRect(12, 12, 168, 168);
+      g.fillStyle = "#ffe14d"; g.font = "bold 56px monospace"; g.textAlign = "center"; g.textBaseline = "middle";
+      g.fillText("DVD", 96, 98);
+      const startUrl = new URL(location.href);
+      startUrl.searchParams.set("v", APP_VERSION);
+      const manifest = {
+        name: `DVD Screensaver (${APP_VERSION})`,
+        short_name: "DVD",
+        id: `./?app=dvd-${APP_VERSION}`,
+        start_url: startUrl.toString(),
+        scope: "./",
+        display: "fullscreen",
+        display_override: ["fullscreen", "standalone"],
+        background_color: "#000000",
+        theme_color: "#000000",
+        icons: [{ src: icon.toDataURL("image/png"), sizes: "192x192", type: "image/png", purpose: "any maskable" }]
+      };
+      const link = document.createElement("link");
+      link.rel = "manifest";
+      link.href = URL.createObjectURL(new Blob([JSON.stringify(manifest)], { type: "application/manifest+json" }));
+      document.head.appendChild(link);
+    } catch {}
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+      const swCode = `const C="dvd-${APP_VERSION}";self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll([self.registration.scope])));self.skipWaiting();});self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))));self.clients.claim();});self.addEventListener("fetch",e=>{if(e.request.method!=="GET")return;e.respondWith(fetch(e.request).then(r=>{const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp)).catch(()=>{});return r;}).catch(()=>caches.match(e.request)));});`;
+      navigator.serviceWorker.register(URL.createObjectURL(new Blob([swCode], { type: "text/javascript" })), { scope: "./" }).catch(() => {});
+    }
+  };
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault(); deferredPrompt = e; installBtn.hidden = false;
+    if (pwaStatus) pwaStatus.textContent = `Installation plein écran prête (${APP_VERSION}).`;
+  });
+  window.addEventListener("appinstalled", () => {
+    deferredPrompt = null; installBtn.hidden = true;
+    if (pwaStatus) pwaStatus.textContent = `Application installée (${APP_VERSION}).`;
+  });
+
   const cache = new Map();
   let scaled = null, viewW = 0, viewH = 0, dpr = 1, logoW = 0, logoH = 0;
-  let entities = [], eliminated = [], champion = null;
+  let entities = [], eliminated = [], champion = null, betLost = false, betRank = null;
   let paused = false, dirty = true, last = 0, matchSec = 0, hits = 0, popTimer = null, idleTimer = null, wakeLock = null, audio = null;
 
   const fmt = (sec) => `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`;
@@ -191,6 +251,15 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
     const copy = arr.slice();
     for (let i = copy.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [copy[i], copy[j]] = [copy[j], copy[i]]; }
     return copy;
+  };
+  const getBetObj = () => ROYALE_COLORS.find((c) => c.name === state.betColor) || null;
+
+  const syncBetOptions = () => {
+    const n = Math.max(2, Math.min(10, Number(state.royaleCount) || 10));
+    const activeNames = entities.length ? entities.map((e) => e.name) : ROYALE_COLORS.slice(0, n).map((c) => c.name);
+    if (state.betColor && !activeNames.includes(state.betColor)) state.betColor = "";
+    betSelect.innerHTML = `<option value="">Aucun pari</option>` + activeNames.map((name) => `<option value="${name}">${name}</option>`).join("");
+    betSelect.value = state.betColor || "";
   };
 
   const getSprite = (color) => {
@@ -225,52 +294,73 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
   const renderLeaderboard = () => {
     const show = state.royale && state.showLb && settings.hidden;
     lbEl.hidden = !show;
-    winPop.hidden = !(state.royale && champion);
+    const bet = getBetObj();
+    const showPop = state.royale && (champion || betLost);
+    winPop.hidden = !showPop;
+    winPop.classList.toggle("is-lost", Boolean(betLost && !champion));
     if (!state.royale) return;
+
+    if (bet) {
+      lbBet.hidden = false;
+      lbBet.innerHTML = `<span class="lb-swatch" style="background:${bet.hex}"></span><span>Pari : ${bet.name}</span>`;
+    } else lbBet.hidden = true;
+
     const alive = entities.filter((e) => e.alive);
     lbAlive.textContent = `${alive.length}/${entities.length}`;
     const ordered = [...alive, ...[...eliminated].reverse()];
     lbList.innerHTML = ordered.map((e, idx) => {
       const isChamp = champion && e.id === champion.id;
-      const cls = ["lb-item", e.alive ? "" : "is-out", isChamp ? "is-champ" : ""].filter(Boolean).join(" ");
+      const isBet = bet && e.name === bet.name;
+      const cls = ["lb-item", e.alive ? "" : "is-out", isChamp ? "is-champ" : "", isBet ? "is-bet" : ""].filter(Boolean).join(" ");
       const status = isChamp ? "WIN" : (e.alive ? "LIVE" : `#${entities.length - e.outOrder + 1}`);
       return `<li class="${cls}"><span class="lb-rank">${idx + 1}.</span><span class="lb-swatch" style="background:${e.color}"></span><span>${e.name}</span><span class="lb-status">${status}</span></li>`;
     }).join("");
+
+    lbBanner.classList.remove("is-lost");
     if (champion) {
-      lbBanner.hidden = false; lbBanner.textContent = `★ ${champion.name} gagne ★`;
-      winPop.textContent = `★ ${champion.name} gagne ★`;
+      lbBanner.hidden = false;
+      if (bet && champion.name === bet.name) {
+        lbBanner.textContent = `★ Pari gagné (#1 ${champion.name}) ★`;
+        winPop.textContent = `★ Pari gagné (#1 ${champion.name}) ★`;
+      } else if (bet) {
+        lbBanner.classList.add("is-lost");
+        const rankTxt = betRank ? `#${betRank}` : "";
+        lbBanner.textContent = `✕ Pari perdu · ${rankTxt} ✕`;
+        winPop.textContent = `✕ Pari perdu · ${rankTxt} ✕`;
+      } else {
+        lbBanner.textContent = `★ ${champion.name} gagne ★`;
+        winPop.textContent = `★ ${champion.name} gagne ★`;
+      }
+    } else if (bet && betLost) {
+      lbBanner.hidden = false; lbBanner.classList.add("is-lost");
+      const rankTxt = betRank ? `#${betRank}` : "";
+      lbBanner.textContent = `✕ Pari perdu · ${rankTxt} ✕`;
+      winPop.textContent = `✕ Pari perdu · ${rankTxt} (${bet.name}) ✕`;
     } else lbBanner.hidden = true;
   };
 
   const initRoyale = () => {
-    eliminated = []; champion = null; matchSec = 0; matchEl.textContent = "00:00";
+    eliminated = []; champion = null; betLost = false; betRank = null; matchSec = 0; matchEl.textContent = "00:00";
     const n = Math.max(2, Math.min(10, Number(state.royaleCount) || 10));
     const pool = shuffle(ROYALE_COLORS).slice(0, n);
     entities = pool.map((c, i) => {
       const a = ((32 + i * 2.5 + Math.random() * 12) * Math.PI) / 180;
       return { id: i, name: c.name, color: c.hex, alive: true, outOrder: 0, x: Math.random() * Math.max(1, viewW - logoW), y: Math.random() * Math.max(1, viewH - logoH), dx: Math.random() < .5 ? -1 : 1, dy: Math.random() < .5 ? -1 : 1, ax: Math.cos(a) * Math.SQRT2, ay: Math.sin(a) * Math.SQRT2, lastCorner: 0 };
     });
-    renderLeaderboard(); draw();
+    syncBetOptions(); renderLeaderboard(); draw();
   };
 
   const syncEntities = () => {
     if (state.royale) return initRoyale();
-    eliminated = []; champion = null; matchSec = 0;
+    eliminated = []; champion = null; betLost = false; betRank = null; matchSec = 0;
     const prev = entities[0];
     const a = (45 * Math.PI) / 180;
     entities = [{
-      id: 0,
-      name: "",
-      color: prev && prev.color ? prev.color : pickClassic(),
-      alive: true,
-      outOrder: 0,
+      id: 0, name: "", color: prev && prev.color ? prev.color : pickClassic(), alive: true, outOrder: 0,
       x: prev ? Math.min(Math.max(0, prev.x), Math.max(0, viewW - logoW)) : Math.random() * Math.max(1, viewW - logoW),
       y: prev ? Math.min(Math.max(0, prev.y), Math.max(0, viewH - logoH)) : Math.random() * Math.max(1, viewH - logoH),
-      dx: prev ? prev.dx : (Math.random() < .5 ? -1 : 1),
-      dy: prev ? prev.dy : (Math.random() < .5 ? -1 : 1),
-      ax: Math.cos(a) * Math.SQRT2,
-      ay: Math.sin(a) * Math.SQRT2,
-      lastCorner: 0
+      dx: prev ? prev.dx : (Math.random() < .5 ? -1 : 1), dy: prev ? prev.dy : (Math.random() < .5 ? -1 : 1),
+      ax: Math.cos(a) * Math.SQRT2, ay: Math.sin(a) * Math.SQRT2, lastCorner: 0
     }];
     renderLeaderboard(); draw();
   };
@@ -295,8 +385,12 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
 
   const onCorner = (ent) => {
     beep8bit();
-    if (state.royale && ent && ent.alive && !champion) {
+    if (state.royale && ent && ent.alive && !champion && !betLost) {
       ent.alive = false; eliminated.push(ent); ent.outOrder = eliminated.length;
+      const rank = entities.length - ent.outOrder + 1;
+      if (state.betColor && ent.name === state.betColor) {
+        betLost = true; betRank = rank;
+      }
       const alive = entities.filter((e) => e.alive);
       if (alive.length === 1) champion = alive[0];
       else if (alive.length === 0) champion = ent;
@@ -314,9 +408,11 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
   };
 
   const syncUI = () => {
+    syncBetOptions();
     document.querySelectorAll("[data-set]").forEach((el) => {
       const k = el.dataset.set;
       if (el.type === "checkbox") el.checked = Boolean(state[k]);
+      else if (el.tagName === "SELECT") el.value = String(state[k] || "");
       else if (document.activeElement !== el) el.value = String(state[k]);
     });
     document.querySelectorAll("[data-out]").forEach((el) => { el.textContent = String(state[el.dataset.out]) + (el.dataset.suffix || ""); });
@@ -345,23 +441,37 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
   stage.addEventListener("pointerdown", (e) => { bumpIdle(); if (!settings.hidden && !settings.contains(e.target) && !e.target.closest('[data-action="setup"]')) toggleSetup(false); });
   stage.addEventListener("input", (e) => {
     const el = e.target.closest("[data-set]"); if (!el) return;
-    const k = el.dataset.set; state[k] = el.type === "checkbox" ? el.checked : Number(el.value); save();
+    const k = el.dataset.set;
+    state[k] = el.type === "checkbox" ? el.checked : (el.tagName === "SELECT" ? el.value : Number(el.value));
+    save();
     if (k === "royale" || k === "royaleCount") { hits = 0; hitsEl.textContent = "000"; layout(); syncEntities(); }
     else if (k === "size" || k === "royaleSize") layout();
     syncUI();
   });
-  stage.addEventListener("click", (e) => {
+  stage.addEventListener("change", (e) => {
+    const el = e.target.closest("[data-set]"); if (!el || el.tagName !== "SELECT") return;
+    state[el.dataset.set] = el.value; save();
+    if (state.royale && state.betColor) {
+      const idx = eliminated.findIndex((x) => x.name === state.betColor);
+      if (idx !== -1) { betLost = true; betRank = entities.length - (idx + 1) + 1; }
+    }
+    renderLeaderboard();
+  });
+  stage.addEventListener("click", async (e) => {
     const btn = e.target.closest("[data-action]"); if (!btn) return;
     const act = btn.dataset.action;
     if (act === "pause") paused = !paused;
     else if (act === "lb") { state.showLb = !state.showLb; save(); }
     else if (act === "setup") return toggleSetup();
     else if (act === "restart-royale") { hits = 0; hitsEl.textContent = "000"; initRoyale(); }
+    else if (act === "install-pwa" && deferredPrompt) {
+      deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; installBtn.hidden = true;
+    }
     else if (act === "reset") { hits = 0; hitsEl.textContent = "000"; totalSec = 0; totalEl.textContent = "00:00"; saveTime(); }
     syncUI();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.target.closest("input")) return;
+    if (e.target.closest("input,select")) return;
     const k = e.key.toLowerCase();
     if (k === " " || e.code === "Space") { e.preventDefault(); paused = !paused; syncUI(); }
     else if (k === "s") toggleSetup(); else if (k === "f") enterFs(); else if (k === "escape" && !settings.hidden) toggleSetup(false);
@@ -369,18 +479,19 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
   document.addEventListener("fullscreenchange", () => { draw(); if (document.fullscreenElement) reqLock(); });
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { draw(); if (document.fullscreenElement) reqLock(); } });
 
+  setupPWA();
   totalEl.textContent = fmt(totalSec);
   setInterval(() => {
     if (paused) return;
     totalSec++; totalEl.textContent = fmt(totalSec); saveTime();
-    if (state.royale && !champion) { matchSec++; matchEl.textContent = fmt(matchSec); }
+    if (state.royale && !champion && !betLost) { matchSec++; matchEl.textContent = fmt(matchSec); }
   }, 1000);
 
   resize(); syncEntities(); syncUI(); bumpIdle();
 
   const step = (ts) => {
     const dt = Math.min(.05, (ts - last) / 1000 || 0); last = ts;
-    if (!paused && !(state.royale && champion)) {
+    if (!paused && !(state.royale && (champion || betLost))) {
       const maxX = viewW - logoW, maxY = viewH - logoH;
       for (const e of entities) {
         if (!e.alive) continue;
@@ -407,5 +518,4 @@ input[type="range"]{width:100%;accent-color:var(--shadow)}
 </script>
 </body>
 </html>
-
 
